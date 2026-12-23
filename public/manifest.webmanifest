@@ -1,0 +1,10 @@
+{
+  "name": "DreamPocket",
+  "short_name": "DreamPocket",
+  "description": "Save for what matters. Spend with purpose. Simulation only.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080F1C",
+  "theme_color": "#080F1C",
+  "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
